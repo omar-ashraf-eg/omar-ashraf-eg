@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Query result size on a test copy: 423 MiB before, 40.2 MiB after</title>
+<desc>Image made with an AI tool (Claude).</desc>
+<rect x="1" y="1" width="1198" height="334" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+<rect x="40" y="40" width="1120" height="92" rx="12" fill="#94a3b8"/>
+<rect x="40" y="152" width="106" height="92" rx="12" fill="#60a5fa"/>
+<text x="68" y="104" font-size="52" font-weight="700" fill="#0f172a" text-anchor="start">423 MiB</text>
+<text x="1132" y="101" font-size="40" font-weight="600" fill="#0f172a" text-anchor="end">before</text>
+<text x="170" y="216" font-size="52" font-weight="700" fill="#60a5fa" text-anchor="start">40.2 MiB</text>
+<text x="1132" y="213" font-size="40" font-weight="600" fill="#60a5fa" text-anchor="end">90.5% less data</text>
+<text x="40" y="304" font-size="36" font-weight="500" fill="#94a3b8" text-anchor="start">Query result size, measured on a test copy</text>
+</svg>

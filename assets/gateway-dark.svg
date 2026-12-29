@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>One private gateway for every AI model</title>
+<desc>Image made with an AI tool (Claude).</desc>
+<rect x="1" y="1" width="1198" height="538" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+<rect x="320" y="36" width="560" height="468" rx="18" fill="#111d35" stroke="#60a5fa" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="600" y="88" font-size="36" font-weight="600" fill="#60a5fa" text-anchor="middle">Private network</text>
+<rect x="36" y="150" width="216" height="150" rx="14" fill="#334155"/><text x="144" y="238" font-size="37" font-weight="700" fill="#f8fafc" text-anchor="middle">Apps</text>
+<rect x="948" y="150" width="216" height="150" rx="14" fill="#334155"/><text x="1056" y="238" font-size="37" font-weight="700" fill="#f8fafc" text-anchor="middle">AI models</text>
+<rect x="352" y="120" width="496" height="210" rx="16" fill="none" stroke="#60a5fa" stroke-width="3"/>
+<text x="600" y="172" font-size="37" font-weight="700" fill="#f8fafc" text-anchor="middle">LiteLLM gateway</text>
+<rect x="376" y="200" width="212" height="104" rx="14" fill="#60a5fa"/><text x="482" y="265" font-size="37" font-weight="700" fill="#0f172a" text-anchor="middle">Zone A</text>
+<rect x="612" y="200" width="212" height="104" rx="14" fill="#60a5fa"/><text x="718" y="265" font-size="37" font-weight="700" fill="#0f172a" text-anchor="middle">Zone B</text>
+<rect x="352" y="384" width="260" height="94" rx="14" fill="#334155"/><text x="482" y="444" font-size="37" font-weight="700" fill="#f8fafc" text-anchor="middle">PostgreSQL</text>
+<rect x="636" y="384" width="212" height="94" rx="14" fill="#334155"/><text x="742" y="444" font-size="37" font-weight="700" fill="#f8fafc" text-anchor="middle">Redis</text>
+<path d="M252 225L344 225" stroke="#94a3b8" stroke-width="5" fill="none"/><path d="M330 213L348 225L330 237Z" fill="#94a3b8"/>
+<path d="M848 225L940 225" stroke="#94a3b8" stroke-width="5" fill="none"/><path d="M926 213L944 225L926 237Z" fill="#94a3b8"/>
+<path d="M482 330L482 376" stroke="#94a3b8" stroke-width="5" fill="none"/><path d="M470 362L482 380L494 362Z" fill="#94a3b8"/>
+<path d="M742 330L742 376" stroke="#94a3b8" stroke-width="5" fill="none"/><path d="M730 362L742 380L754 362Z" fill="#94a3b8"/>
+</svg>
